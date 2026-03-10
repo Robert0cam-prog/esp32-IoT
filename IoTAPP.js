@@ -1,15 +1,13 @@
-// Configuración Firebase
 var firebaseConfig = {
-  apiKey: "AIzaSyBVJEoR8UDp7-QhoQzOIDtDP3IEu4nPHDE",
-  authDomain: "iot-2010940.firebaseapp.com",
-  databaseURL: "https://iot-2010940-default-rtdb.firebaseio.com",
-  projectId: "iot-2010940",
-  storageBucket: "iot-2010940.firebasestorage.app",
-  messagingSenderId: "519915940421",
-  appId: "1:519915940421:web:08339a2c6de10a6371512c"
+apiKey: "AIzaSyBVJEoR8UDp7-QhoQzOIDtDP3IEu4nPHDE",
+authDomain: "iot-2010940.firebaseapp.com",
+databaseURL: "https://iot-2010940-default-rtdb.firebaseio.com",
+projectId: "iot-2010940",
+storageBucket: "iot-2010940.firebasestorage.app",
+messagingSenderId: "519915940421",
+appId: "1:519915940421:web:08339a2c6de10a6371512c"
 };
 
-// Inicializar Firebase
 firebase.initializeApp(firebaseConfig);
 
 var database = firebase.database();
@@ -105,3 +103,4 @@ valor.toFixed(2) + " m";
 }
 
 });
+
